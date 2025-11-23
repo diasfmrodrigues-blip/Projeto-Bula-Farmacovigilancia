@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale Conosco</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="./index.html" class="header-link">
+            <div class="title-container">
+                <i class="fas fa-pills"></i>
+                <h1>Fale Conosco</h1>
+            </div>
+        </a>
+    </header>
+    
+    <main class="main-content">
+        <div class="contact-container">
+            <p>Tem alguma dúvida ou sugestão? Preencha o formulário abaixo para entrar em contato.</p>
+            <form id="contact-form">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX">
+
+                <label for="logradouro">Logradouro:</label>
+                <input type="text" id="logradouro" name="logradouro">
+
+                <fieldset>
+                    <legend>Você é profissional da saúde?</legend>
+                    <div>
+                        <input type="radio" id="prof-saude-sim" name="profissional-saude" value="sim" required>
+                        <label for="prof-saude-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="prof-saude-nao" name="profissional-saude" value="nao">
+                        <label for="prof-saude-nao">Não</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Você é vinculado a alguma instituição de saúde?</legend>
+                    <div>
+                        <input type="radio" id="inst-saude-sim" name="instituicao-saude" value="sim" required>
+                        <label for="inst-saude-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="inst-saude-nao" name="instituicao-saude" value="nao">
+                        <label for="inst-saude-nao">Não</label>
+                    </div>
+                </fieldset>
+
+                <h2 class="form-section-title">Paciente</h2>
+
+                <label for="paciente-nome">Iniciais ou Nome:</label>
+                <input type="text" id="paciente-nome" name="paciente-nome">
+
+                <fieldset>
+                    <legend>Sexo:</legend>
+                    <div>
+                        <input type="radio" id="sexo-masculino" name="sexo" value="masculino">
+                        <label for="sexo-masculino">Masculino</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="sexo-feminino" name="sexo" value="feminino">
+                        <label for="sexo-feminino">Feminino</label>
+                    </div>
+                     <div>
+                        <input type="radio" id="sexo-outro" name="sexo" value="outro">
+                        <label for="sexo-outro">Outro</label>
+                    </div>
+                </fieldset>
+
+                <label for="paciente-peso">Peso (Kg):</label>
+                <input type="number" id="paciente-peso" name="paciente-peso" step="0.1" placeholder="Ex: 70.5">
+
+                <label for="paciente-nascimento">Data de nascimento:</label>
+                <input type="date" id="paciente-nascimento" name="paciente-nascimento">
+
+                <label for="paciente-altura">Altura (cm):</label>
+                <input type="number" id="paciente-altura" name="paciente-altura" placeholder="Ex: 175">
+
+                <h2 class="form-section-title">Produto</h2>
+
+                <label for="produto-apresentacao">Produto (apresentação e dose):</label>
+                <input type="text" id="produto-apresentacao" name="produto-apresentacao">
+
+                <label for="produto-lote">Lote (número do lote e validade):</label>
+                <input type="text" id="produto-lote" name="produto-lote">
+
+                <label for="produto-motivo">Por que utiliza?</label>
+                <textarea id="produto-motivo" name="produto-motivo" rows="3"></textarea>
+
+                <label for="produto-via">Via de administração:</label>
+                <input type="text" id="produto-via" name="produto-via">
+
+                <label for="produto-uso">Como é utilizado (quantidade e quantas vezes ao dia):</label>
+                <input type="text" id="produto-uso" name="produto-uso">
+
+                <label for="produto-inicio">Início do tratamento:</label>
+                <input type="date" id="produto-inicio" name="produto-inicio">
+
+                <label for="produto-termino">Término do tratamento:</label>
+                <input type="date" id="produto-termino" name="produto-termino">
+
+                <h2 class="form-section-title">Histórico clínico do paciente</h2>
+
+                <fieldset>
+                    <legend>Paciente possui alguma doença?</legend>
+                    <div>
+                        <input type="radio" id="possui-doenca-sim" name="possui-doenca" value="sim">
+                        <label for="possui-doenca-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="possui-doenca-nao" name="possui-doenca" value="nao" checked>
+                        <label for="possui-doenca-nao">Não</label>
+                    </div>
+                </fieldset>
+
+                <div id="doencas-container" class="hidden-section">
+                    <div id="doencas-list"></div>
+                    <button type="button" id="add-doenca-btn">Adicionar doença</button>
+                </div>
+
+                <fieldset>
+                    <legend>Paciente faz uso de outros medicamentos?</legend>
+                    <div>
+                        <input type="radio" id="usa-outros-meds-sim" name="usa-outros-meds" value="sim">
+                        <label for="usa-outros-meds-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="usa-outros-meds-nao" name="usa-outros-meds" value="nao" checked>
+                        <label for="usa-outros-meds-nao">Não</label>
+                    </div>
+                </fieldset>
+
+                <div id="outros-medicamentos-container" class="hidden-section">
+                    <div id="outros-medicamentos-list"></div>
+                    <button type="button" id="add-outro-med-btn">Adicionar medicamento</button>
+                </div>
+
+                <h2 class="form-section-title">Eventos Adversos (EA)</h2>
+
+                <label for="ea-historico">Descreva o histórico do ocorrido:</label>
+                <textarea id="ea-historico" name="ea-historico" rows="4"></textarea>
+
+                <label for="ea-eventos">Eventos Adversos (EAs):</label>
+                <textarea id="ea-eventos" name="ea-eventos" rows="3"></textarea>
+
+                <label for="ea-causa">Qual pode ter sido a causa para o evento relatado:</label>
+                <textarea id="ea-causa" name="ea-causa" rows="3"></textarea>
+
+                <label for="ea-data-inicio">Data de início:</label>
+                <input type="date" id="ea-data-inicio" name="ea-data-inicio">
+
+                <fieldset>
+                    <legend>Se recuperou?</legend>
+                    <div>
+                        <input type="radio" id="ea-recuperou-sim" name="ea-recuperou" value="sim">
+                        <label for="ea-recuperou-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="ea-recuperou-nao" name="ea-recuperou" value="nao" checked>
+                        <label for="ea-recuperou-nao">Não</label>
+                    </div>
+                </fieldset>
+                <div id="recuperacao-data-container" class="hidden-section">
+                    <label for="ea-data-recuperacao">Data da recuperação:</label>
+                    <input type="date" id="ea-data-recuperacao" name="ea-data-recuperacao">
+                </div>
+
+                <fieldset>
+                    <legend>Os eventos adversos foram tratados?</legend>
+                    <div>
+                        <input type="radio" id="ea-tratados-sim" name="ea-tratados" value="sim">
+                        <label for="ea-tratados-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="ea-tratados-nao" name="ea-tratados" value="nao" checked>
+                        <label for="ea-tratados-nao">Não</label>
+                    </div>
+                </fieldset>
+                <div id="tratamento-info-container" class="hidden-section">
+                    <label for="ea-tratamento-info">Qual o tratamento?</label>
+                    <textarea id="ea-tratamento-info" name="ea-tratamento-info" rows="3"></textarea>
+                </div>
+
+                <fieldset>
+                    <legend>Apresentou outros eventos adversos?</legend>
+                    <div>
+                        <input type="radio" id="outros-ea-sim" name="outros-ea" value="sim">
+                        <label for="outros-ea-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="outros-ea-nao" name="outros-ea" value="nao" checked>
+                        <label for="outros-ea-nao">Não</label>
+                    </div>
+                </fieldset>
+                <div id="outros-eventos-adicionais-container" class="hidden-section">
+                    <div id="outros-eventos-list"></div>
+                    <button type="button" id="add-outro-evento-btn">Adicionar outro evento</button>
+                </div>
+
+                <fieldset>
+                    <legend>Suspendeu uso do medicamento por conta do evento adverso?</legend>
+                    <div>
+                        <input type="radio" id="suspendeu-uso-sim" name="suspendeu-uso" value="sim">
+                        <label for="suspendeu-uso-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="suspendeu-uso-nao" name="suspendeu-uso" value="nao" checked>
+                        <label for="suspendeu-uso-nao">Não</label>
+                    </div>
+                </fieldset>
+
+                <h2 class="form-section-title">Forma de contato</h2>
+
+                <p class="form-description">Prezado(a), com base no seu relato, pode ser necessário coletar informações adicionais para o adequado acompanhamento do seu caso. Você autoriza que a equipe de Farmacovigilância entre em contato com você, inclusive por telefone, para essa finalidade?</p>
+
+                <fieldset>
+                    <legend>Autoriza o contato?</legend>
+                    <div>
+                        <input type="radio" id="autoriza-contato-sim" name="autoriza-contato" value="sim">
+                        <label for="autoriza-contato-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="autoriza-contato-nao" name="autoriza-contato" value="nao" checked>
+                        <label for="autoriza-contato-nao">Não</label>
+                    </div>
+                </fieldset>
+
+                <div id="preferencia-contato-container" class="hidden-section">
+                    <label for="preferencia-contato">Selecione uma opção:</label>
+                    <select id="preferencia-contato" name="preferencia-contato">
+                        <option value="ambos">Aceito contato em ambos</option>
+                        <option value="email">Somente por email</option>
+                        <option value="telefone">Somente por telefone</option>
+                    </select>
+                </div>
+
+                <button type="submit">Enviar</button>
+
+                <p class="form-note">
+                    Importante: Você sabia que também pode notificar qualquer evento adverso diretamente à Anvisa pelo Sistema VigiMed? Basta 
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/notificacoes/vigimed" target="_blank">clicar aqui</a> 
+                    para fazer o seu relato.
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-location">Brasil</div>
+        <ul class="footer-links">
+            <li><a href="https://github.com/diasfmrodrigues-blip">Github</a></li>
+        </ul>
+        <div class="footer-contact">
+            <a href="./index.html" target="_blank">Página Inicial</a>
+        </div>
+    </footer>
+    <!-- Carrega o script específico para a página de contato -->
+    <script src="contact.js" defer></script>
+</body>
+</html>

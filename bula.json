@@ -1,0 +1,256 @@
+{
+  "medicamentos": [
+    {
+      "nome": "AD-FURP",
+      "apresentacao": "Pomada Bisnaga com 25 g",
+      "bula_url": "https://consultaremedios.com.br/ad-furp/bula?srsltid=AfmBOoqUnI86Sy_KmLbwruI0iBMdq-PX7mHJ2Yshiq_wkTYGMhSJGjl8",
+      "descricao": "Pomada utilizada para o tratamento de assaduras e pequenas irritações da pele, formando uma camada protetora.",
+      "icone_classe": "fas fa-briefcase-medical"
+    },
+    {
+      "nome": "AMOXICILINA",
+      "apresentacao": "Cápsula Gelatinosa Dura 500 mg",
+      "bula_url": "https://consultaremedios.com.br/amoxicilina/bula?srsltid=AfmBOoqPq6VR1gzHAL6kiOyR464jfdIgMhBIAlI1L1mFRR6m6LbME5P7",
+      "descricao": "Antibiótico de amplo espectro usado para tratar diversas infecções bacterianas, como infecções respiratórias, de ouvido e de pele.",
+      "icone_classe": "fas fa-capsules"
+    },
+    {
+      "nome": "AMOXICILINA",
+      "apresentacao": "Pó p/ Suspensão Oral 50 mg/mL Frasco com 150 mL",
+      "bula_url": "https://consultaremedios.com.br/amoxicilina/bula?srsltid=AfmBOoqPq6VR1gzHAL6kiOyR464jfdIgMhBIAlI1L1mFRR6m6LbME5P7",
+      "descricao": "Antibiótico de amplo espectro em formato de suspensão oral, ideal para crianças e adultos com dificuldade de engolir cápsulas.",
+      "icone_classe": "fas fa-prescription-bottle"
+    },
+    {
+      "nome": "AZATIOPRINA",
+      "apresentacao": "Comprimido 50 mg",
+      "bula_url": "https://consultaremedios.com.br/azatioprina/bula?srsltid=AfmBOopF9sHTlzshUThc3hYz8liyK0ggop__dQroQRTAemF0HerJk2I-",
+      "descricao": "Imunossupressor utilizado para prevenir a rejeição de órgãos transplantados e no tratamento de doenças autoimunes.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "BENZILPENICILINA BENZATINA",
+      "apresentacao": "Pó p/ Suspensão Injetável 600.000 UI",
+      "bula_url": "https://consultaremedios.com.br/benzilpenicilina-benzatina/bula?srsltid=AfmBOoo4hIKNnFLJ5wM0ZWk9uW2xmW-aClQIQcRBGJydjwQV0lvCpFdA",
+      "descricao": "Antibiótico injetável de longa duração, usado principalmente para tratar infecções bacterianas como sífilis e febre reumática.",
+      "icone_classe": "fas fa-syringe"
+    },
+    {
+      "nome": "BENZILPENICILINA BENZATINA",
+      "apresentacao": "Pó p/ Suspensão Injetável 1.200.000 UI",
+      "bula_url": "https://consultaremedios.com.br/benzilpenicilina-benzatina/bula?srsltid=AfmBOooZh9HWcLsSKa0xm47AXPQzSLTpyz_uWVTYtW48lJjLwaEfpgtH",
+      "descricao": "Antibiótico injetável de longa duração, usado principalmente para tratar infecções bacterianas como sífilis e febre reumática.",
+      "icone_classe": "fas fa-syringe"
+    },
+    {
+      "nome": "BROMIDRATO DE GALANTAMINA",
+      "apresentacao": "Cápsula dura de liberação prolongada 8 mg, 16 mg, 24 mg",
+      "bula_url": "https://consultaremedios.com.br/bromidrato-de-galantamina/bula?srsltid=AfmBOorqzKP7KIG4MimET6aL2Eh91Gzot4M_eWsH3hx3wkt8U4ckaZak",
+      "descricao": "Medicamento utilizado para tratar os sintomas da demência associada à doença de Alzheimer de intensidade leve a moderada.",
+      "icone_classe": "fas fa-capsules"
+    },
+    {
+      "nome": "CAPTOPRIL",
+      "apresentacao": "Comprimido 25 mg",
+      "bula_url": "https://consultaremedios.com.br/captopril/bula?srsltid=AfmBOopN7DaD8hLGQ3cD4tDLwTI5TKSWltTIZfpyGFO3N3jG-fLO6N4-",
+      "descricao": "Medicamento usado para tratar pressão alta (hipertensão) e insuficiência cardíaca, ajudando a relaxar os vasos sanguíneos.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "CEFALEXINA",
+      "apresentacao": "Cápsula Gelatinosa Dura 500 mg",
+      "bula_url": "https://consultaremedios.com.br/cefalexina/bula?srsltid=AfmBOooSe1SwZlMNkxUA7l0eNO9PQu3JxVlGuk-aIgIFWJtk0V-gJBJZ",
+      "descricao": "Antibiótico do grupo das cefalosporinas, eficaz contra uma variedade de infecções bacterianas, como as de pele, ossos e trato urinário.",
+      "icone_classe": "fas fa-capsules"
+    },
+    {
+      "nome": "CEFALEXINA",
+      "apresentacao": "Pó p/ Suspensão Oral 250 mg/5 mL Frasco com 60 mL",
+      "bula_url": "https://consultaremedios.com.br/cefalexina/bula?srsltid=AfmBOooSe1SwZlMNkxUA7l0eNO9PQu3JxVlGuk-aIgIFWJtk0V-gJBJZ",
+      "descricao": "Antibiótico do grupo das cefalosporinas, eficaz contra uma variedade de infecções bacterianas, como as de pele, ossos e trato urinário.",
+      "icone_classe": "fas fa-prescription-bottle"
+    },
+    {
+      "nome": "DEXAMETASONA",
+      "apresentacao": "Creme 1 mg/g Bisnaga com 10 g",
+      "bula_url": "https://consultaremedios.com.br/dexametasona/bula?srsltid=AfmBOopBP4xhBt01eRm-RFPJ-AbGNzIaCaYd-qXU-3OWll08INjZhHGf",
+      "descricao": "Corticosteroide com potente ação anti-inflamatória, usado para tratar condições alérgicas e inflamatórias da pele.",
+      "icone_classe": "fas fa-briefcase-medical"
+    },
+    {
+      "nome": "DIAZEPAM",
+      "apresentacao": "Comprimido 5 e 10 mg",
+      "bula_url": "https://consultaremedios.com.br/diazepam/bula?srsltid=AfmBOorbgei9V-VprY_hX5jL21DJ0E2CBdLZYE4m5AJX-_NJszjXBBIm",
+      "descricao": "Ansiolítico e relaxante muscular da classe dos benzodiazepínicos, indicado para ansiedade, agitação e espasmos musculares.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "DIPIRONA",
+      "apresentacao": "Comprimido 500 mg",
+      "bula_url": "https://consultaremedios.com.br/dipirona-monoidratada/bula?srsltid=AfmBOortQEr1rSRARnHfoXXxJtA4tRvjMEQWqurIYwl9dwX8uYLw5Naj",
+      "descricao": "Analgésico e antitérmico amplamente utilizado para o alívio de dores de cabeça, dores musculares e febre.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "DONEPEZILA",
+      "apresentacao": "Comprimido Revestido 5 mg, 10 mg",
+      "bula_url": "https://consultaremedios.com.br/cloridrato-de-donepezila/bula?srsltid=AfmBOopaoJ52NMvPqnqSN0X7dLphOWf_eLwf-3jmN5ae4ZumDl56ZYoW",
+      "descricao": "Inibidor da colinesterase usado para o tratamento sintomático da doença de Alzheimer de leve a moderada intensidade.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "ESTREPTOMICINA",
+      "apresentacao": "Pó p/ Solução Injetável 1 g",
+      "bula_url": "https://consultaremedios.com.br/estreptomicina-furp/bula?srsltid=AfmBOoofvnpe1X39bXQSi1d0Aqi0_DI7ZCk3zHOvj0RA9Mh4_WtM4E3o",
+      "descricao": "Antibiótico aminoglicosídeo usado principalmente no tratamento da tuberculose e outras infecções bacterianas graves.",
+      "icone_classe": "fas fa-syringe"
+    },
+    {
+      "nome": "ETAMBUTOL",
+      "apresentacao": "Comprimido Revestido 400 mg",
+      "bula_url": "https://consultaremedios.com.br/dicloridrato-de-etambutol/bula?srsltid=AfmBOoo-iiFmQz0Mf28GsCsXYqREZXpeAz7o8J-gyD2QD9DHivhTYjdW",
+      "descricao": "Agente bacteriostático usado em combinação com outros medicamentos para o tratamento da tuberculose.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "FENITOÍNA",
+      "apresentacao": "Comprimido 100 mg",
+      "bula_url": "https://consultaremedios.com.br/fenitoina/bula?srsltid=AfmBOoqXuvhX22700TLAbczBud7fDae8QW2P-cno938bWfFvGrai4T70",
+      "descricao": "Anticonvulsivante utilizado para controlar e prevenir crises epilépticas e convulsões.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "FENOBARBITAL",
+      "apresentacao": "Comprimido 100 mg",
+      "bula_url": "https://consultaremedios.com.br/fenobarbital/bula?srsltid=AfmBOor0GiyAT34k91QVvpIMW2uSP0tusvbUv75khHxu-M55tUpiliJT",
+      "descricao": "Barbitúrico com propriedades anticonvulsivantes e sedativas, usado no tratamento da epilepsia e como sedativo.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "FUMARATO DE TENOFOVIR DESOPROXILA + LAMIVUDINA",
+      "apresentacao": "Comprimido Revestido (3000 + 300) mg",
+      "bula_url": "https://consultaremedios.com.br/lamivudina-fumarato-de-tenofovir-desoproxila/bula?srsltid=AfmBOoqaNsIVsxEoIrJbVFbjdFfvYL0mrA81yyyhgEAZOLVxu8YozUe7",
+      "descricao": "Combinação de antirretrovirais usada no tratamento da infecção pelo HIV e, em alguns casos, da hepatite B crônica.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "GLIBENCLAMIDA",
+      "apresentacao": "Comprimido 5 mg",
+      "bula_url": "https://consultaremedios.com.br/glibenclamida/bula?srsltid=AfmBOoqbTu5doyjxS7ZQs_a4B8EUWnlkyUkVuhtXqMOWBdqSLliRBgwm",
+      "descricao": "Antidiabético oral que estimula a produção de insulina pelo pâncreas, usado no tratamento do diabetes tipo 2.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "HALOPERIDOL",
+      "apresentacao": "Comprimido 5 mg",
+      "bula_url": "https://consultaremedios.com.br/haloperidol/bula?srsltid=AfmBOoqkl1zc90ARy62KKc1bH1eVr6Jo7wo3AmbwGy_5Um7Q32lFbaSH",
+      "descricao": "Antipsicótico usado no tratamento de esquizofrenia, transtorno bipolar e outros distúrbios psicóticos.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "HIDROCLOROTIAZIDA",
+      "apresentacao": "Comprimido 25 mg",
+      "bula_url": "https://consultaremedios.com.br/hidroclorotiazida/bula?srsltid=AfmBOoom_DZMXzb5JiRtYiH5NJBN2MEvW2hI4h5F10G03--HUmxkwoOy",
+      "descricao": "Diurético utilizado para tratar pressão alta (hipertensão) e o acúmulo de líquidos (edema) no corpo.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "HIDRÓXIDO DE ALUMÍNIO",
+      "apresentacao": "Suspensão Oral 6% Frasco com 150 mL",
+      "bula_url": "https://consultaremedios.com.br/hidroxido-de-aluminio/bula?srsltid=AfmBOoqS9gWT-9KFbJytRXKEVhLiJaKnQD1xALFl1nTYA1p78rCWnM22",
+      "descricao": "Antiácido que neutraliza o excesso de ácido no estômago, aliviando a azia, má digestão e gastrite.",
+      "icone_classe": "fas fa-prescription-bottle"
+    },
+    {
+      "nome": "LAMIVUDINA",
+      "apresentacao": "Comprimido Revestido 150 mg",
+      "bula_url": "https://consultaremedios.com.br/lamivudina/bula?srsltid=AfmBOoqfeOX1G4CpXJP-kF-yt6N0nrbewvNG4RMd4rAxui1KneeP-ShV",
+      "descricao": "Antirretroviral usado no tratamento da infecção pelo HIV e da hepatite B crônica.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "LAMIVUDINA + ZIDOVUDINA",
+      "apresentacao": "Comprimido Revestido (150 + 300) mg",
+      "bula_url": "https://consultaremedios.com.br/lamivudina-zidovudina/bula?srsltid=AfmBOor_n2LQt1CDczss8mIkpb8z7XNdcUwYN2cDA-o5hV0-agxcTAnX",
+      "descricao": "Combinação de antirretrovirais para o tratamento da infecção pelo HIV, ajudando a controlar o vírus.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "METILDOPA",
+      "apresentacao": "Comprimido Revestido 250 mg",
+      "bula_url": "https://consultaremedios.com.br/metildopa/bula?srsltid=AfmBOopqEzi8lWGSzAva-R2lHqyth8N6rRFIZ0cb4pcuKt4qsDBI9kSB",
+      "descricao": "Anti-hipertensivo de ação central, frequentemente usado para tratar pressão alta durante a gravidez.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "METOCLOPRAMIDA",
+      "apresentacao": "Comprimido 10 mg",
+      "bula_url": "https://consultaremedios.com.br/cloridrato-de-metoclopramida/bula?srsltid=AfmBOor9soxK3HcXk7lItZ-KHu_ED3Tv0f7C6UXuwSDHO11J37J3W8aF",
+      "descricao": "Medicamento que alivia náuseas e vômitos, além de facilitar o esvaziamento do estômago.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "METRONIDAZOL",
+      "apresentacao": "Suspensão Oral 40 mg/mL Frasco com 100 mL",
+      "bula_url": "https://consultaremedios.com.br/metronidazol/bula?srsltid=AfmBOopH6LLblGdZC4ZlGqtI7tcCPNnG3dZHOgHXeefOVdiSqap5jFVO",
+      "descricao": "Antibiótico e antiparasitário eficaz contra infecções causadas por bactérias anaeróbias e protozoários.",
+      "icone_classe": "fas fa-prescription-bottle"
+    },
+    {
+      "nome": "PARACETAMOL",
+      "apresentacao": "Solução Oral/Gotas 200 mg/mL Frasco com 15 mL",
+      "bula_url": "https://consultaremedios.com.br/paracetamol/bula?srsltid=AfmBOorXKX",
+      "descricao": "Analgésico e antitérmico popular para o alívio de dores leves a moderadas e para reduzir a febre.",
+      "icone_classe": "fas fa-tint"
+    },
+    {
+      "nome": "PIRAZINAMIDA",
+      "apresentacao": "Comprimido 500 mg",
+      "bula_url": "https://consultaremedios.com.br/pirazinamida/bula?srsltid=AfmBOoqE-I-5oDAkvEeN1kZmxJ-Yanknu9Wm5iI0zlN49w5gPgJxY3pP",
+      "descricao": "Medicamento bactericida usado em combinação com outros fármacos para o tratamento da tuberculose.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "PROPRANOLOL",
+      "apresentacao": "Comprimido 40 mg",
+      "bula_url": "https://consultaremedios.com.br/cloridrato-de-propranolol/bula?srsltid=AfmBOoqjvU7DJvpVMv8VyPZ4QpPlnkpUmDMNln53ZQf6jm_4uzz2mS0Phttps://consultaremedios.com.br/cloridrato-de-propranolol/bula?srsltid=AfmBOoqjvU7DJvpVMv8VyPZ4QpPlnkpUmDMNln53ZQf6jm_4uzz2mS0P",
+      "descricao": "Beta-bloqueador usado para tratar pressão alta, angina, arritmias cardíacas e para prevenir enxaquecas.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "SAIS PARA REIDRATAÇÃO ORAL",
+      "apresentacao": "Pó Oral",
+      "bula_url": "https://consultaremedios.com.br/sais-de-reidratacao/bula?srsltid=AfmBOopjfFnQSxl_yp_endEv-yfTu64zhmT2UURNsyvxkralhety9iRB",
+      "descricao": "Mistura de eletrólitos e glicose para prevenir e tratar a desidratação causada por diarreia e vômitos.",
+      "icone_classe": "fas fa-mortar-pestle"
+    },
+    {
+      "nome": "SOFOSBUVIR",
+      "apresentacao": "Comprimido Revestido 400 mg",
+      "bula_url": "https://consultaremedios.com.br/sofosbuvir/bula?srsltid=AfmBOore9K0J3pdNPISBh0yJIeG6hk5Kz1eokEijHS_GpTG9fKKFIzpB",
+      "descricao": "Antiviral de ação direta usado no tratamento da hepatite C crônica, geralmente em combinação com outros medicamentos.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "SULFADIAZINA",
+      "apresentacao": "Comprimido 500 mg",
+      "bula_url": "https://consultaremedios.com.br/sulfadiazina/bula?srsltid=AfmBOorO0AfItBNH7jR2G9BTet_AYNnYKnEBYdQ4-c07wlLDZIBw5JnW",
+      "descricao": "Antibiótico do grupo das sulfonamidas, usado no tratamento de infecções bacterianas, especialmente toxoplasmose.",
+      "icone_classe": "fas fa-tablets"
+    },
+    {
+      "nome": "SULFATO FERROSO",
+      "apresentacao": "Solução Oral/Gotas 25 mg Fe++/mL Frasco com 30 mL",
+      "bula_url": "https://consultaremedios.com.br/sulfato-ferroso/bula?srsltid=AfmBOop-ajyiceEQET1RSnGJoXZZJSr493HShjhpFG0oyo6CCs2FmxJK",
+      "descricao": "Suplemento de ferro para prevenir e tratar a anemia ferropriva, condição causada pela deficiência de ferro.",
+      "icone_classe": "fas fa-tint"
+    },
+    {
+      "nome": "SULFATO FERROSO",
+      "apresentacao": "Comprimido Revestido 40 mg",
+      "bula_url": "https://consultaremedios.com.br/sulfato-ferroso/bula?srsltid=AfmBOop-ajyiceEQET1RSnGJoXZZJSr493HShjhpFG0oyo6CCs2FmxJK",
+      "descricao": "Suplemento de ferro para prevenir e tratar a anemia ferropriva, condição causada pela deficiência de ferro.",
+      "icone_classe": "fas fa-tablets"
+    }
+  ]
+}
